@@ -1,0 +1,67 @@
+.projects-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background-color: white;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+}
+
+.page-title {
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+.project-card {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.project-img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  border-radius: 8px;
+  border: 1px solid #aaa;
+  background-color: #f8f8f8;
+}
+
+.project-info {
+  text-align: left;
+}
+
+.project-info h3 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+}
+
+.links {
+  display: flex;
+  gap: 10px;
+}
+
+.links a {
+  display: inline-block;
+  text-decoration: none;
+  border: 1px solid #333;
+  border-radius: 6px;
+  padding: 4px 10px;
+  color: #333;
+  font-size: 15px;
+}
+
+.links a:hover {
+  background-color: #eaeaea;
+}

@@ -1,0 +1,36 @@
+.header {
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 20px;        
+  background-color: white;    
+}
+
+.nav {
+  display: flex;
+  justify-content: center;     
+  padding: 15px 0;          
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 30px;                
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: #333;
+  font-size: 18px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-list a:hover {
+  color: #007bff;           
+}
+
+.active {
+  color: #007bff;              
+  text-decoration: underline; 
+}
